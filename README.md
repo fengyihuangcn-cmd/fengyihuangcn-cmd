@@ -1,10 +1,10 @@
 ## Hi, I'm Fengyi Huang 👋
 
-🎓 Undergraduate @ **Jimei University** · Computer Science
-💼 Intern @ **Baosight (宝信软件)**, Automation Dept., Nanjing Branch — Shanghai Baowu Steel Group
-🚀 Interested in **AI & Machine Learning**
-🌱 Currently learning: PyTorch / 数据结构
-💬 Ask me about: Python
+🎓 Undergraduate @ **Jimei University** · Computer Science\
+💼 Intern @ **Baosight (宝信软件)**, Automation Dept., Nanjing Branch — Shanghai Baowu Steel Group\
+🚀 Interested in **AI & Machine Learning**\
+🌱 Currently learning: PyTorch / 数据结构\
+💬 Ask me about: Python\
 📫 Reach me: fengyi.huang.cn@gmail.com
 
 ---
